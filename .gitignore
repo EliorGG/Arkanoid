@@ -1,0 +1,25 @@
+.idea/
+*.iml
+out/
+bin/
+*.class
+*.jar.bak
+*.zip
+*.pdf
+sources.txt
+.DS_Store
+
+# Other IDEs
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+.vscode/

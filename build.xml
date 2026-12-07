@@ -1,0 +1,30 @@
+<project default="compile">
+
+    <path id="classpath">
+        <pathelement location="bin"/>
+        <pathelement location="lib/biuoop-1.4.jar"/>
+    </path>
+
+    <!-- Compile all java files under `src`, and export .class files into `bin` -->
+    <target name="compile">
+        <mkdir dir="bin"/>
+        <javac classpathref="classpath" srcdir="src" destdir="bin" includeantruntime="false"/>
+    </target>
+
+    <target name="clean">
+        <delete dir="bin"/>
+    </target>
+
+    <target name="run" depends="compile" >
+        <java classname="BreakoutGame" classpathref="classpath" fork="true" failonerror="true"/>
+    </target>
+
+    <target name="check">
+        <java jar="lib/checkstyle-8.44-all.jar" fork="true" failonerror="true">
+            <arg value="-c"/>
+            <arg file="lib/biuoop.xml"/>
+            <arg file="src"/>
+        </java>
+    </target>
+
+</project>
