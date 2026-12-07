@@ -1,6 +1,6 @@
 # Breakout
 
-A Java implementation of Arkanoid, developed as a final project for Bar-Ilan University's Object-Oriented Programming course. Guide the paddle to keep the balls in play and clear the board.
+A Java implementation of Arkanoid, developed as a project for Bar-Ilan University's Object-Oriented Programming course. Guide the paddle to keep the balls in play and clear the board.
 
 ## Gameplay
 
